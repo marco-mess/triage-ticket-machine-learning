@@ -1,0 +1,13 @@
+﻿id,title,body,category_predicted,category_confidence,priority_predicted,priority_confidence
+1,Errore durante il login,Non riesco ad accedere al portale clienti e la procedura è bloccata.,Tecnico,0.5905366563944628,alta,0.49757525253178053
+2,Richiesta copia fattura,Vorrei ricevere una copia della fattura relativa all'ultimo ordine effettuato.,Amministrazione,0.6914382632011665,media,0.4058902593988552
+3,Informazioni su nuova offerta,Vorrei conoscere i dettagli della promozione disponibile per nuovi clienti; non è una richiesta urgente.,Commerciale,0.45457553966587494,media,0.35358186854992685
+4,Pagamento non aggiornato,Il pagamento risulta effettuato ma la pratica è ancora aperta e chiedo una verifica.,Amministrazione,0.7658503118379446,media,0.46731391235504094
+5,Problema caricamento file,Durante il caricamento del documento il sistema restituisce un errore e non permette di completare la procedura.,Tecnico,0.7287895393726251,alta,0.5989508593111487
+6,Richiesta preventivo,La nostra azienda vorrebbe ricevere un preventivo per una nuova fornitura; la richiesta può essere gestita senza urgenza.,Commerciale,0.5053951395357644,bassa,0.8705159896306153
+7,Password non funzionante,Il reset password non permette di accedere all'area clienti e blocca l'attività dell'utente.,Tecnico,0.4740343667707341,alta,0.7871218010058927
+8,Verifica dati fiscali,Vorrei aggiornare la partita IVA associata al profilo aziendale prima della prossima fatturazione.,Amministrazione,0.35429741166007317,alta,0.4275386566596921
+9,Stato ordine cliente,Chiedo aggiornamenti sui tempi di consegna dell'ordine effettuato.,Commerciale,0.6597512670603659,alta,0.340122919523383
+10,Servizio online bloccato,Il servizio non è raggiungibile e impedisce di completare la procedura.,Tecnico,0.5210240187839981,alta,0.8783491323795677
+11,Chiarimento su dashboard,Vorrei capire come consultare i dati nella dashboard; non ci sono errori o blocchi.,Tecnico,0.6862627085045869,bassa,0.4118203398405054
+12,Aggiornamento offerta commerciale,Il cliente chiede un aggiornamento sull'offerta perché deve confermare l'ordine nei prossimi giorni.,Commerciale,0.762445752463847,bassa,0.37187779062264487

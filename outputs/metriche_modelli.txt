@@ -1,0 +1,75 @@
+
+REPORT METRICHE MODELLI
+=======================
+
+Dataset:
+- Numero esempi training set: 288
+- Numero esempi test set: 72
+- Suddivisione: 80% training, 20% test
+- Random state: 42
+
+Distribuzione categorie nel training set:
+category
+Amministrazione    96
+Commerciale        96
+Tecnico            96
+
+Distribuzione categorie nel test set:
+category
+Amministrazione    24
+Commerciale        24
+Tecnico            24
+
+Distribuzione priorità nel training set:
+priority
+alta     96
+bassa    96
+media    96
+
+Distribuzione priorità nel test set:
+priority
+alta     24
+bassa    24
+media    24
+
+
+MODELLO 1 - CLASSIFICAZIONE CATEGORIA
+-------------------------------------
+Obiettivo:
+prevedere il reparto corretto tra Amministrazione, Commerciale e Tecnico.
+
+Accuracy: 0.9306
+F1 macro: 0.9295
+
+Report per classe:
+                 precision    recall  f1-score   support
+
+Amministrazione       0.88      0.96      0.92        24
+    Commerciale       0.96      1.00      0.98        24
+        Tecnico       0.95      0.83      0.89        24
+
+       accuracy                           0.93        72
+      macro avg       0.93      0.93      0.93        72
+   weighted avg       0.93      0.93      0.93        72
+
+
+
+MODELLO 2 - STIMA PRIORITÀ
+--------------------------
+Obiettivo:
+prevedere la priorità operativa tra bassa, media e alta.
+
+Accuracy: 0.9167
+F1 macro: 0.9166
+
+Report per classe:
+              precision    recall  f1-score   support
+
+       bassa       0.96      0.96      0.96        24
+       media       0.88      0.92      0.90        24
+        alta       0.91      0.88      0.89        24
+
+    accuracy                           0.92        72
+   macro avg       0.92      0.92      0.92        72
+weighted avg       0.92      0.92      0.92        72
+
