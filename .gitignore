@@ -1,0 +1,24 @@
+# Ambiente virtuale
+.venv/
+venv/
+env/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Cache Streamlit
+.streamlit/
+
+# File di sistema
+.DS_Store
+Thumbs.db
+
+# File temporanei
+*.tmp
+*.log
+
+# Notebook checkpoint
+.ipynb_checkpoints/
